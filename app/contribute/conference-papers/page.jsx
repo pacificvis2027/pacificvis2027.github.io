@@ -165,6 +165,15 @@ export default function Page() {
         </p>
       </section>
 
+      <section>
+        <h2 className="h2">Reviewer Guidelines</h2>
+        <p className="lead mt-3">
+          <a href="/contribute/reviewer-guidelines/" className="link underline">
+            Reviewer Guidelines (Conference Paper Track)
+          </a>
+        </p>
+      </section>
+
       <TrackChairs title="Paper Chairs" people={CHAIRS}>
         <p className="lead">
           Contact:{' '}

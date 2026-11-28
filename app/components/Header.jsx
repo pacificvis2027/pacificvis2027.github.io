@@ -18,6 +18,7 @@ const NAV_ITEMS = [
       { label: 'Workshops',                  href: '/contribute/workshops/' },
       { label: 'Paper Topics',               href: '/contribute/paper-topics/' },
       { label: 'Paper Submission Guidelines',href: '/contribute/paper-submission-guidelines/' },
+      { label: 'Reviewer Guidelines (Conference Paper Track)', href: '/contribute/reviewer-guidelines/' },
     ],
   },
   {
