@@ -60,6 +60,7 @@ export default function Header() {
   const [isNavigating, setIsNavigating] = useState(false);
   const pathname = usePathname();
   const isTravel = pathname === '/travel' || pathname.startsWith('/travel/');
+  const mobileVisibility = isTravel ? 'xl:hidden' : '2xl:hidden';
   const navRef = useRef(null);
   const navigationTimerRef = useRef(null);
 
@@ -95,8 +96,10 @@ export default function Header() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200 bg-white">
-      <div className={'mx-auto flex w-full max-w-7xl items-center px-5 sm:px-8 lg:px-10 ' + (isTravel ? 'h-24' : 'h-40')}>
+    <header
+      className={`sticky top-0 z-50 border-b border-slate-200 bg-white ${isTravel ? '[--header-height:6rem]' : '[--header-height:10rem]'}`}
+    >
+      <div className="mx-auto flex h-[var(--header-height)] w-full max-w-7xl items-center px-5 sm:px-8 lg:px-10">
         <Link
           href="/"
           className="flex shrink-0 items-center"
@@ -133,9 +136,10 @@ export default function Header() {
 
         <button
           type="button"
-          className={'ml-auto grid h-9 w-9 place-items-center rounded border border-slate-300 text-slate-700 ' + (isTravel ? 'xl:hidden' : '2xl:hidden')}
+          className={`ml-auto grid h-9 w-9 place-items-center rounded border border-slate-300 text-slate-700 ${mobileVisibility}`}
           aria-label="Toggle navigation"
           aria-expanded={mobileOpen}
+          aria-controls={mobileOpen ? 'mobile-navigation' : undefined}
           onClick={() => setMobileOpen((v) => !v)}
         >
           <svg
@@ -156,7 +160,11 @@ export default function Header() {
       </div>
 
       {mobileOpen && (
-        <div className={'border-t border-slate-200 bg-white ' + (isTravel ? 'xl:hidden' : '2xl:hidden')}>
+        <nav
+          id="mobile-navigation"
+          aria-label="Mobile"
+          className={`mobile-navigation ${mobileVisibility}`}
+        >
           <div className="container-page flex flex-col py-3">
             {NAV_ITEMS.map((item) => (
               <MobileNavItem
@@ -166,7 +174,7 @@ export default function Header() {
               />
             ))}
           </div>
-        </div>
+        </nav>
       )}
 
       {isNavigating && (

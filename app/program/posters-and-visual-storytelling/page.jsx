@@ -8,7 +8,7 @@ export const metadata = {
 const POSTER_CHAIRS = [
   {
     name: 'Minsuk Kahng',
-    affiliation: 'Yonsei University',
+    affiliation: 'Seoul National University',
     photo: '/images/committee/minsuk-kahng.jpg',
   },
   {

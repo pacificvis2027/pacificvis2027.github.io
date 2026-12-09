@@ -78,7 +78,7 @@ const SECTIONS = [
     members: [
       {
         name: 'Minsuk Kahng',
-        affiliation: 'Yonsei University',
+        affiliation: 'Seoul National University',
         photo: '/images/committee/minsuk-kahng.jpg',
       },
       {
@@ -300,7 +300,7 @@ const TVCG_PROGRAM_COMMITTEE = [
   { name: 'Hyeon Jeon', affiliation: 'Aarhus University' },
   { name: 'Radu Jianu', affiliation: 'University of London' },
   { name: 'Alark Joshi', affiliation: 'University of San Francisco' },
-  { name: 'Minsuk Kahng', affiliation: 'Yonsei University' },
+  { name: 'Minsuk Kahng', affiliation: 'Seoul National University' },
   { name: 'Philipp Kindermann', affiliation: 'University of Trier' },
   { name: 'Martin Krzywinski', affiliation: 'BC Cancer Research Centre' },
   { name: 'Kostiantyn Kucher', affiliation: 'Linnaeus University' },

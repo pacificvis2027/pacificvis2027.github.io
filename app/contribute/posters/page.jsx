@@ -6,7 +6,7 @@ export const metadata = { title: 'Posters — PacificVis 2027' };
 const CHAIRS = [
   {
     name: 'Minsuk Kahng',
-    affiliation: 'Yonsei University',
+    affiliation: 'Seoul National University',
     photo: '/images/committee/minsuk-kahng.jpg',
   },
   {

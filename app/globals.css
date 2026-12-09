@@ -56,6 +56,12 @@ body {
     @apply py-12 sm:py-14;
   }
 
+  .mobile-navigation {
+    @apply absolute inset-x-0 top-full overflow-y-auto overscroll-y-contain border-y border-slate-200 bg-white;
+    max-height: calc(100vh - var(--header-height) - 1px);
+    max-height: calc(100dvh - var(--header-height) - 1px);
+  }
+
   .h1 {
     @apply break-words font-serif text-4xl font-bold tracking-tight text-slate-900 sm:text-6xl;
   }
