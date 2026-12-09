@@ -62,6 +62,7 @@ export default function Header() {
   const isTravel = pathname === '/travel' || pathname.startsWith('/travel/');
   const mobileVisibility = isTravel ? 'xl:hidden' : '2xl:hidden';
   const navRef = useRef(null);
+  const mobileNavRef = useRef(null);
   const navigationTimerRef = useRef(null);
 
   useEffect(() => {
@@ -75,6 +76,7 @@ export default function Header() {
   }, []);
 
   const startNavigation = (href) => {
+    setMobileOpen(false);
     const targetPath = href.replace(/\/$/, '') || '/';
     const currentPath = pathname.replace(/\/$/, '') || '/';
     if (targetPath !== currentPath) {
@@ -90,6 +92,23 @@ export default function Header() {
     setOpenDropdown(null);
     setMobileOpen(false);
   }, [pathname]);
+
+  useEffect(() => {
+    if (!mobileOpen) return;
+
+    const root = document.documentElement;
+    const updateScrollLock = () => {
+      const menuVisible = mobileNavRef.current?.getClientRects().length > 0;
+      root.classList.toggle('mobile-menu-open', menuVisible);
+    };
+
+    updateScrollLock();
+    window.addEventListener('resize', updateScrollLock);
+    return () => {
+      window.removeEventListener('resize', updateScrollLock);
+      root.classList.remove('mobile-menu-open');
+    };
+  }, [mobileOpen, isTravel]);
 
   useEffect(() => {
     return () => window.clearTimeout(navigationTimerRef.current);
@@ -161,6 +180,7 @@ export default function Header() {
 
       {mobileOpen && (
         <nav
+          ref={mobileNavRef}
           id="mobile-navigation"
           aria-label="Mobile"
           className={`mobile-navigation ${mobileVisibility}`}
