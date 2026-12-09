@@ -33,9 +33,11 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body className="bg-white text-slate-800 antialiased">
         <Header />
-        <Banner />
-        <main>{children}</main>
-        <Footer />
+        <div className="site-content">
+          <Banner />
+          <main>{children}</main>
+          <Footer />
+        </div>
       </body>
     </html>
   );

@@ -19,6 +19,10 @@ html.mobile-menu-open {
   overscroll-behavior-y: none;
 }
 
+html.mobile-menu-open .site-content {
+  visibility: hidden;
+}
+
 html,
 body {
   background-color: var(--color-bg);
@@ -62,9 +66,9 @@ body {
   }
 
   .mobile-navigation {
-    @apply absolute inset-x-0 top-full overflow-y-auto overscroll-y-contain border-y border-slate-200 bg-white;
-    max-height: calc(100vh - var(--header-height) - 1px);
-    max-height: calc(100dvh - var(--header-height) - 1px);
+    @apply absolute inset-x-0 top-full overflow-y-auto overscroll-y-contain border-t border-slate-200 bg-white;
+    height: calc(100vh - var(--header-height));
+    height: calc(100dvh - var(--header-height));
   }
 
   .h1 {
