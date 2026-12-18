@@ -43,7 +43,7 @@ const TRACKS = [
   {
     name: 'Visualization Meets AI Workshop',
     href: '/contribute/workshops/',
-    submission: 'December 18, 2026',
+    submission: 'December 22, 2026',
     notification: 'February 1, 2027',
     cameraReady: 'March 1, 2027 (source files)',
   },

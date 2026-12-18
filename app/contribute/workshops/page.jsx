@@ -17,7 +17,7 @@ const CHAIRS = [
 ];
 
 const DEADLINES = [
-  ['Paper due', 'December 18, 2026'],
+  ['Paper due', 'December 22, 2026'],
   ['First-cycle notification from workshop chairs', 'February 1, 2027'],
   ['Revision due', 'February 15, 2027'],
   ['Second-cycle notification from workshop chairs', 'February 22, 2027'],
