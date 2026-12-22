@@ -7,7 +7,7 @@ export default function PageShell({ title, eyebrow, children }) {
         </p>
       )}
       <h1 className="h1 mt-2">{title}</h1>
-      <div className="mt-6 space-y-5">{children}</div>
+      <div className="page-shell-content mt-6 space-y-5">{children}</div>
     </article>
   );
 }

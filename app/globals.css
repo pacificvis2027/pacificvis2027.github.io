@@ -65,6 +65,10 @@ body {
     @apply py-12 sm:py-14;
   }
 
+  .page-shell-content > :not([hidden]) ~ :is(h2, section):not([hidden]) {
+    @apply mt-10 sm:mt-12;
+  }
+
   .mobile-navigation {
     @apply absolute inset-x-0 top-full overflow-y-auto overscroll-y-contain border-t border-slate-200 bg-white;
     height: calc(100vh - var(--header-height));

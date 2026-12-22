@@ -14,7 +14,7 @@ export default function Page() {
       eyebrow="Contribute"
       title="IEEE PacificVis 2027 Conference Paper Track: Reviewer Guidelines"
     >
-      <div className="space-y-10 text-lg leading-8 text-slate-700">
+      <div className="space-y-10 text-lg leading-8 text-slate-700 sm:space-y-12">
         <section className="space-y-4">
           <h2 className={SECTION_HEADING}>Purpose and scope</h2>
           <p>
@@ -406,6 +406,9 @@ export default function Page() {
             PacificVis a venue where strong work is recognized, and where every
             author leaves with a better paper, whatever the decision.
           </p>
+        </section>
+
+        <section className="space-y-4">
           <h3 className="font-bold">Further reading</h3>
           <ul className={BULLETS}>
             <li>
@@ -435,6 +438,9 @@ export default function Page() {
               </a>
             </li>
           </ul>
+        </section>
+
+        <section className="space-y-4">
           <h3 className="font-bold">Questions.</h3>
           <p>
             Contact the Conference Paper Track chairs via{' '}
