@@ -14,7 +14,7 @@ export default function Page() {
       eyebrow="Contribute"
       title="IEEE PacificVis 2027 Conference Paper Track: Reviewer Guidelines"
     >
-      <div className="space-y-10 text-lg leading-8 text-slate-700 sm:space-y-12">
+      <div className="space-y-12 text-lg leading-8 text-slate-700 sm:space-y-16">
         <section className="space-y-4">
           <h2 className={SECTION_HEADING}>Purpose and scope</h2>
           <p>
