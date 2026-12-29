@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import PageShell from '../../components/PageShell';
 import TrackChairs from '../../components/TrackChairs';
 
@@ -44,6 +45,19 @@ export default function Page() {
       </section>
 
       <TrackChairs title="Workshop Chairs" people={CHAIRS} />
+
+      <section className="border-t border-slate-200 pt-6">
+        <h2 className="h2">IEEE Workshop on Agentic AI for VIS</h2>
+        <p className="lead mt-4">
+          This workshop explores how autonomous AI agents can collaborate with
+          people throughout the visualization lifecycle.
+        </p>
+        <p className="lead mt-4">
+          <Link href="/contribute/workshops/agentic-ai-for-vis/" className="link">
+            View the workshop goals and chairs
+          </Link>
+        </p>
+      </section>
     </PageShell>
   );
 }

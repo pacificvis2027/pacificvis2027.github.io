@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import PageShell from '../../components/PageShell';
 import TrackChairs from '../../components/TrackChairs';
 
@@ -33,15 +34,24 @@ export default function Page() {
   return (
     <PageShell eyebrow="Contribute" title="Workshops">
       <p className="lead">
-        PacificVis 2027 will host the Visualization Meets AI 2027 workshop in
-        Busan, South Korea. The workshop explores research at the intersection
-        of AI-enhanced visualization (AI4VIS) and visualization-enhanced AI
-        (VIS4AI).
+        PacificVis 2027 will host{' '}
+        <a href="#visualization-meets-ai" className="link">
+          Visualization Meets AI 2027
+        </a>{' '}
+        and the{' '}
+        <Link href="/contribute/workshops/agentic-ai-for-vis/" className="link">
+          IEEE Workshop on Agentic AI for VIS
+        </Link>{' '}
+        in Busan, South Korea.
       </p>
 
-      <section>
+      <section id="visualization-meets-ai" className="scroll-mt-44">
         <h2 className="h2">Visualization Meets AI 2027</h2>
         <div className="mt-4 space-y-4">
+          <p className="lead">
+            The workshop explores research at the intersection of AI-enhanced
+            visualization (AI4VIS) and visualization-enhanced AI (VIS4AI).
+          </p>
           <p className="lead">
             The workshop welcomes full-paper submissions that integrate
             visualization and artificial intelligence or machine learning.
@@ -81,7 +91,7 @@ export default function Page() {
       </section>
 
       <section>
-        <h2 className="h2">Important Dates</h2>
+        <h2 className="h2">VisMeetsAI Important Dates</h2>
         <p className="muted">
           All deadlines are at 11:59pm (23:59) Anywhere on Earth (AoE).
         </p>
@@ -105,7 +115,7 @@ export default function Page() {
         </div>
       </section>
 
-      <TrackChairs title="Workshop Chairs" people={CHAIRS}>
+      <TrackChairs title="VisMeetsAI Workshop Chairs" people={CHAIRS}>
         <p className="lead">
           Contact:{' '}
           <a href="mailto:pvis_ai4vis@pvis.org" className="link">
