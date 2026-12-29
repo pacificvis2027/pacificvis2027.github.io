@@ -1,10 +1,11 @@
 import Link from 'next/link';
 import PageShell from '../../components/PageShell';
 import TrackChairs from '../../components/TrackChairs';
+import { WORKSHOP_CHAIRS as AGENTIC_AI_CHAIRS } from './agentic-ai-for-vis/chairs';
 
 export const metadata = { title: 'Workshops — PacificVis 2027' };
 
-const CHAIRS = [
+const VISMEETSAI_CHAIRS = [
   {
     name: 'Takanori Fujiwara',
     affiliation: 'University of Arizona',
@@ -115,7 +116,7 @@ export default function Page() {
         </div>
       </section>
 
-      <TrackChairs title="VisMeetsAI Workshop Chairs" people={CHAIRS}>
+      <TrackChairs title="VisMeetsAI Workshop Chairs" people={VISMEETSAI_CHAIRS}>
         <p className="lead">
           Contact:{' '}
           <a href="mailto:pvis_ai4vis@pvis.org" className="link">
@@ -123,6 +124,11 @@ export default function Page() {
           </a>
         </p>
       </TrackChairs>
+
+      <TrackChairs
+        title="Agentic AI for VIS Workshop Chairs"
+        people={AGENTIC_AI_CHAIRS}
+      />
     </PageShell>
   );
 }
